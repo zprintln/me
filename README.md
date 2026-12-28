@@ -7,7 +7,7 @@ Welcome to LUNA. This is where I showcase the software I've built, products I've
 
 My work spans **software engineering, artificial intelligence, product development, and human-centered design**. I enjoy working across the stack, solving complex problems, and turning ambitious ideas into practical, intuitive experiences.
 
-I grew up in a household with **no screens, but plenty of curiosity**. That experience shaped how I see technology: not simply as something to build, but as something that should empower people, remove barriers, and make a meaningful difference.
+I grew up in a household with **no screens, but plenty of curiosity**. That experience shaped how I see technology: as something that should empower people, remove barriers, and make a meaningful difference.
 
 I believe the best technology is built with both technical depth and human perspective.
 
