@@ -3,7 +3,7 @@
 
 **Developer Portfolio:** [zprintln.github.io/me](https://zprintln.github.io/me/)
 
-Welcome to LUNA. This is where I showcase the software I've built, products I've helped shape, and ideas I've brought to life through technology.
+Welcome to LUNA. This is where I showcase the software I've built, products I've designed, and ideas I've brought to life through technology.
 
 My work spans **software engineering, artificial intelligence, product development, and human-centered design**. I enjoy working across the stack, solving complex problems, and turning ambitious ideas into practical, intuitive experiences.
 
