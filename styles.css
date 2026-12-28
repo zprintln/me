@@ -61,9 +61,11 @@ h1 {
     font-style: normal;
     font-weight: 800;
     line-height: 107px;
-    letter-spacing: 0em;
+    letter-spacing: 0;
     text-align: left;
     margin: 0;
+    width: 100%;
+    white-space: nowrap;
 }
 
 h5 {
@@ -344,10 +346,13 @@ html.transition *:after {
 
 .hero {
     padding-top: 9rem;
+    width: 100%;
 }
 
 .header {
     padding-bottom: 7.5rem;
+    width: 100%;
+    max-width: none;
 }
 
 .desc-row {
