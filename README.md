@@ -1,14 +1,19 @@
-# Luna Software - Developer Portfolio
 
-https://zprintln.github.io/me/
+# LUNA | Software & Technology
 
-This is my portfolio! It’s where I show what I’ve built, organized, and learned—both in tech and in community.
+**Developer Portfolio:** [zprintln.github.io/me](https://zprintln.github.io/me/)
 
-I grew up in a household with **no screens**, but a lot of curiosity. That shaped how I approach technology: empathetically, obsessively, and always thinking about **how to build for everyone**.
+Welcome to LUNA. This is where I showcase the software I've built, products I've helped shape, and ideas I've brought to life through technology.
 
-## Connect With Me
+My work spans **software engineering, artificial intelligence, product development, and human-centered design**. I enjoy working across the stack, solving complex problems, and turning ambitious ideas into practical, intuitive experiences.
 
-* **LinkedIn:** [linkedin.com/in/zadie-moon](https://www.linkedin.com/in/zadie-moon/)
-* **Email:** contactzadiemoon@gmail.com
+I grew up in a household with **no screens, but plenty of curiosity**. That experience shaped how I see technology: not simply as something to build, but as something that should empower people, remove barriers, and make a meaningful difference.
 
+I believe the best technology is built with both technical depth and human perspective.
+
+## Connect
+
+- **Portfolio:** [zprintln.github.io/me](https://zprintln.github.io/me/)
+- **LinkedIn:** [linkedin.com/in/zadie-moon](https://www.linkedin.com/in/zadie-moon/)
+- **Email:** [contactzadiemoon@gmail.com](mailto:contactzadiemoon@gmail.com)
 
