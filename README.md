@@ -5,7 +5,7 @@
 
 Welcome to LUNA. This is where I showcase the software I've built, products I've designed, and ideas I've brought to life through technology.
 
-My work spans **software engineering, artificial intelligence, product development, and human-centered design**. I enjoy working across the stack, solving complex problems, and turning ambitious ideas into practical, intuitive experiences.
+My work spans **software engineering, artificial intelligence, product development, and human-centered design**. I enjoy working across the stack, solving complex problems, and turning ambitious ideas into practical experiences.
 
 I grew up in a household with **no screens, but plenty of curiosity**. That experience shaped how I see technology: as something that should empower people, remove barriers, and make a meaningful difference.
 
